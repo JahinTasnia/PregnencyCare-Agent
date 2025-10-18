@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-core
+langchain-groq
+pydantic
+python-dateutil
+python-dotenv
+rich
